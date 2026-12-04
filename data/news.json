@@ -1,11 +1,23 @@
 {
-"updatedAt": "2026-12-04T08:50:33.625359+00:00",
+"updatedAt": "2026-12-04T09:33:54.719083+00:00",
 "news": [
+{
+"title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+"url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+"source": "CNBC",
+"date": "2026-12-04T09:32:06+00:00"
+},
 {
 "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
 "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
 "source": "CNBC",
-"date": "2026-12-04T08:35:03+00:00"
+"date": "2026-12-04T09:29:37+00:00"
+},
+{
+"title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+"url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+"source": "CNBC",
+"date": "2026-12-04T09:07:43+00:00"
 },
 {
 "title": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor",
@@ -48,18 +60,6 @@
 "url": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
 "source": "CNBC",
 "date": "2026-12-04T05:17:33+00:00"
-},
-{
-"title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
-"url": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-"source": "CNBC",
-"date": "2026-12-04T04:57:36+00:00"
-},
-{
-"title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-"url": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-"source": "CNBC",
-"date": "2026-12-04T03:51:41+00:00"
 }
 ]
 }
