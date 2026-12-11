@@ -1,11 +1,17 @@
 {
-"updatedAt": "2026-12-11T05:39:13.228753+00:00",
+"updatedAt": "2026-12-11T06:21:20.758296+00:00",
 "news": [
+{
+"title": "Quantumania: How quantum computers work and why they could threaten digital security",
+"url": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+"source": "CNBC",
+"date": "2026-12-11T06:02:14+00:00"
+},
 {
 "title": "Stock futures dip after Thursday\u2019s broad sell-off rocks major indexes: Live updates",
 "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
 "source": "CNBC",
-"date": "2026-12-11T05:32:00+00:00"
+"date": "2026-12-11T06:00:09+00:00"
 },
 {
 "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
@@ -54,12 +60,6 @@
 "url": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
 "source": "CNBC",
 "date": "2026-12-11T00:16:09+00:00"
-},
-{
-"title": "GameStop\u2019s stock drops 13% after the company proposes more than doubling its share count",
-"url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"date": "2026-12-11T00:16:00+00:00"
 }
 ]
 }
