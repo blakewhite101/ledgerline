@@ -1,65 +1,65 @@
 {
-"updatedAt": "2026-12-20T21:21:01.478337+00:00",
+"updatedAt": "2026-12-21T04:57:12.865794+00:00",
 "news": [
 {
-"title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
+"title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+"url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"date": "2026-12-21T04:30:00+00:00"
+},
+{
+"title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+"url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"date": "2026-12-21T04:15:00+00:00"
+},
+{
+"title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+"url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+"source": "MarketWatch",
+"date": "2026-12-21T04:11:00+00:00"
+},
+{
+"title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+"url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+"source": "CNBC",
+"date": "2026-12-21T03:46:08+00:00"
+},
+{
+"title": "Nvidia customer Megaspeed could face further action in Singapore",
+"url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+"source": "CNBC",
+"date": "2026-12-21T03:38:01+00:00"
+},
+{
+"title": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
+"url": "https://www.cnbc.com/2026/12/21/malaysia-barisan-nasional-coalition-withdraws-support.html",
+"source": "CNBC",
+"date": "2026-12-21T02:45:34+00:00"
+},
+{
+"title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+"url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+"source": "CNBC",
+"date": "2026-12-21T01:35:58+00:00"
+},
+{
+"title": "Ignore death crosses and other nonsense \u2014 signs of market resilience are everywhere",
+"url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+"source": "CNBC",
+"date": "2026-12-20T23:45:53+00:00"
+},
+{
+"title": "SpaceX aborts Starship test flight due to fuel leak",
 "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
 "source": "CNBC",
-"date": "2026-12-20T21:03:41+00:00"
+"date": "2026-12-20T22:39:30+00:00"
 },
 {
 "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
 "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
 "source": "CNBC",
 "date": "2026-12-20T20:06:14+00:00"
-},
-{
-"title": "Anthropic to block Claude from being used to pretrain new AI models",
-"url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-"source": "CNBC",
-"date": "2026-12-20T19:30:58+00:00"
-},
-{
-"title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-"url": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html",
-"source": "CNBC",
-"date": "2026-12-20T18:45:41+00:00"
-},
-{
-"title": "3 big things we're watching in the holiday-shortened trading week ahead",
-"url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-"source": "CNBC",
-"date": "2026-12-20T18:18:35+00:00"
-},
-{
-"title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-"url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-"source": "CNBC",
-"date": "2026-12-20T18:18:29+00:00"
-},
-{
-"title": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-"url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"date": "2026-12-20T17:05:00+00:00"
-},
-{
-"title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-"url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-"source": "MarketWatch",
-"date": "2026-12-20T16:45:00+00:00"
-},
-{
-"title": "I retired at 40 and felt like I lost my identity\u2014the cure was returning to what I loved at 16",
-"url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
-"source": "CNBC",
-"date": "2026-12-20T16:30:02+00:00"
-},
-{
-"title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
-"url": "https://www.cnbc.com/2026/12/20/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv.html",
-"source": "CNBC",
-"date": "2026-12-20T15:30:27+00:00"
 }
 ]
 }
