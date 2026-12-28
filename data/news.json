@@ -1,6 +1,12 @@
 {
-"updatedAt": "2026-12-28T22:13:49.737892+00:00",
+"updatedAt": "2026-12-28T23:10:03.736604+00:00",
 "news": [
+{
+"title": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+"url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+"source": "CNBC",
+"date": "2026-12-28T22:49:48+00:00"
+},
 {
 "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
 "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
@@ -54,12 +60,6 @@
 "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
 "source": "MarketWatch",
 "date": "2026-12-28T19:31:00+00:00"
-},
-{
-"title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
-"url": "https://www.cnbc.com/2026/12/28/noreaster-storms-us-east-west-coast.html",
-"source": "CNBC",
-"date": "2026-12-28T19:23:02+00:00"
 }
 ]
 }
